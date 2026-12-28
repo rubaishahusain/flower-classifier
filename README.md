@@ -120,12 +120,3 @@ The evaluation results are generated when the program runs.
 - Compare Decision Tree performance with other classification algorithms.
 - Improve the prediction interface.
 
-## 👩‍💻 Author
-
-**Your Name**
-
-GitHub: [YOUR-USERNAME](https://github.com/YOUR-USERNAME)
-
-## 📜 License
-
-This project is developed for educational purposes as a Machine Learning project.
